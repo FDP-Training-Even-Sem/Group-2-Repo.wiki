@@ -21,8 +21,8 @@
 |Cost|08|Datum|++|--|
 |Maintenance|06|Datum|++|+-|
 |safety|07|Datum|+-|+-|
-|+score|0|59|46|
-|-score|0|21|34|
-|Total|0|38|12|
+|+score||0|59|46|
+|-score||0|21|34|
+|Total||0|38|12|
 
 
