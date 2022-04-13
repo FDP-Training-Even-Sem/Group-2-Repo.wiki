@@ -1,7 +1,8 @@
 # CONCEPT DESIGNS 1.3
-## 1.3.1 Design-1 by Keerthana
-## 1.3.2 Design-2 by Savita
-## 1.3.3 Design-3 by Anirudha
+## 1.3.1 Design-1
+
+## 1.3.2 Design-2
+## 1.3.3 Design-3
 # WEIGHTAGE FOR THE STATED OBJECTIVES 1.4
 |OBJECTIVE|WEIGHTAGE|
 |---------|---------|
@@ -12,15 +13,16 @@
 |Maintenance|06|
 |Safety|07|
 # PUGH CHART 1.5
-|Objectives|Weightage|Keerthana|Savita|Anirudha|
+|Objectives|Weightage|Design 1|Design 2|Design 3|
 |----------|---------|---------|------|--------|
-|Aesthetics|06|+-|++|++|
-|Semiautomatic|08|++|+-|++
-|Portable|05|++|--|+-|
-|Cost|08|++|++|--|
-|Maintenance|06|+-|+-|+-|
-|safety|07|+-|+-|+-|
-|+ Score
-
+|Aesthetics|06|Datum|+-|++|
+|Semiautomatic|08|Datum|+-|++|
+|Portable|05|Datum|++|+-|
+|Cost|08|Datum|++|--|
+|Maintenance|06|Datum|++|+-|
+|safety|07|Datum|+-|+-|
+|+score|0|59|46|
+|-score|0|21|34|
+|Total|0|38|12|
 
 
