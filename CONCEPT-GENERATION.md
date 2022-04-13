@@ -1,5 +1,6 @@
 # CONCEPT DESIGNS 1.3
 ## 1.3.1 Design-1
+![](https://github.com/FDP-Training-Even-Sem/Group-2-Repo/blob/main/Design%201.jpeg?raw=true)
 
 ## 1.3.2 Design-2
 ## 1.3.3 Design-3
