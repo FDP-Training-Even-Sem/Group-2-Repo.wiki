@@ -3,6 +3,7 @@
 ![](https://github.com/FDP-Training-Even-Sem/Group-2-Repo/blob/main/Design%201.jpeg?raw=true)
 
 ## 1.3.2 Design-2
+![](https://github.com/FDP-Training-Even-Sem/Group-2-Repo/blob/main/Design%202..jpeg?raw=true)
 ## 1.3.3 Design-3
 # WEIGHTAGE FOR THE STATED OBJECTIVES 1.4
 |OBJECTIVE|WEIGHTAGE|
